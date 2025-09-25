@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Simple Website</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <a href="#" class="logo">MySite</a>
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#features">Features</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Build something simple and beautiful</h1>
+        <p>A minimal starter template with HTML + separate CSS.</p>
+        <a class="btn" href="#features">Explore Features</a>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>About</h2>
+        <p>
+          This template shows a basic layout: header, hero, content sections, and a footer.
+          It’s responsive and easy to customize.
+        </p>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <div class="container grid">
+        <article class="card">
+          <h3>Fast</h3>
+          <p>Pure HTML & CSS—no build steps, no setup.</p>
+        </article>
+        <article class="card">
+          <h3>Responsive</h3>
+          <p>Mobile-first layout that adapts to different screens.</p>
+        </article>
+        <article class="card">
+          <h3>Clean</h3>
+          <p>Readable structure and simple utility classes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <div class="container">
+        <h2>Contact</h2>
+        <form class="contact-form" action="#" method="post">
+          <label>
+            Name
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+          <label>
+            Email
+            <input type="email" name="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Message
+            <textarea name="message" rows="4" placeholder="How can we help?" required></textarea>
+          </label>
+          <button class="btn" type="submit">Send</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> MySite. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Optional: simple year updater (remove if you want pure HTML/CSS only)
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
